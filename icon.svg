@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <rect x="6" y="6" width="500" height="500" rx="110" fill="#1b1e24" stroke="#2f343d" stroke-width="4"/>
+  <text x="256" y="256" text-anchor="middle" dominant-baseline="central" font-family="DejaVu Sans, Segoe UI, Arial, sans-serif" font-weight="700" font-size="200" fill="#e6e6e6">PST</text>
+</svg>
